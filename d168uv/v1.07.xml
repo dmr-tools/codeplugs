@@ -3911,9 +3911,10 @@
           <done/>
         </meta>
       </unused>
-      <int width="1h" format="unsigned">
+      <int width="1h" format="unsigned" default="255">
         <meta>
           <name>Next index</name>
+          <brief>If last list element, this value is set to ffh.</brief>
           <firmware>1.07</firmware>
           <done/>
         </meta>
